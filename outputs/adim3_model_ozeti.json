@@ -1,0 +1,61 @@
+{
+  "rf_best_params": {
+    "criterion": "gini",
+    "max_depth": 5,
+    "max_features": "sqrt",
+    "min_samples_leaf": 1,
+    "min_samples_split": 10,
+    "n_estimators": 50
+  },
+  "rf_cv5_best_auc": 0.9008,
+  "rf_oob_score": 0.7975,
+  "rf_ohe_best_params": {
+    "criterion": "gini",
+    "max_depth": 4,
+    "max_features": "sqrt",
+    "min_samples_leaf": 2,
+    "min_samples_split": 5,
+    "n_estimators": 100
+  },
+  "rf_ohe_cv5_best_auc": 0.9029,
+  "dt_gini_best_params": {
+    "max_depth": 5,
+    "min_samples_leaf": 10,
+    "min_samples_split": 2
+  },
+  "dt_entropy_best_params": {
+    "max_depth": 4,
+    "min_samples_leaf": 10,
+    "min_samples_split": 2
+  },
+  "lr_best_params": {
+    "C": 0.5
+  },
+  "top5_features_mdi": [
+    {
+      "Değişken": "cp",
+      "Klinik Tanım": "Göğüs Ağrısı Tipi (cp)",
+      "Gini / MDI Önemi (%)": 18.31
+    },
+    {
+      "Değişken": "thal",
+      "Klinik Tanım": "Talyum Sintigrafisi (thal)",
+      "Gini / MDI Önemi (%)": 17.46
+    },
+    {
+      "Değişken": "oldpeak",
+      "Klinik Tanım": "ST Depresyonu (oldpeak)",
+      "Gini / MDI Önemi (%)": 12.06
+    },
+    {
+      "Değişken": "ca",
+      "Klinik Tanım": "Floroskopi Damar Sayısı (ca)",
+      "Gini / MDI Önemi (%)": 11.76
+    },
+    {
+      "Değişken": "thalach",
+      "Klinik Tanım": "Maks. Kalp Hızı (thalach)",
+      "Gini / MDI Önemi (%)": 10.72
+    }
+  ]
+}

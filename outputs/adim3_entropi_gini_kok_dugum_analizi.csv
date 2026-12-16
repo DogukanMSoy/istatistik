@@ -1,0 +1,14 @@
+﻿Değişken,Klinik Tanım,Kök Entropi H(S),Kök Gini(S),Optimal Bölünme Eşiği,Bilgi Kazancı - IG (ID3),Kazanç Oranı - Gain Ratio (C4.5),Gini Azalması - ΔGini (CART)
+thal,Talyum Sintigrafisi (thal),0.9951,0.4966,<= 4.50,0.2221,0.2246,0.1455
+cp,Göğüs Ağrısı Tipi (cp),0.9951,0.4966,<= 3.50,0.1783,0.1784,0.1177
+ca,Floroskopi Damar Sayısı (ca),0.9951,0.4966,<= 0.50,0.156,0.1619,0.1039
+exang,Egzersiz Anjinası (exang),0.9951,0.4966,<= 0.50,0.1314,0.1442,0.0877
+thalach,Maks. Kalp Hızı (thalach),0.9951,0.4966,<= 150.50,0.1131,0.1141,0.0761
+oldpeak,ST Depresyonu (oldpeak),0.9951,0.4966,<= 1.70,0.106,0.1397,0.0697
+slope,ST Eğimi (slope),0.9951,0.4966,<= 1.50,0.1007,0.1008,0.0675
+sex,Cinsiyet (sex),0.9951,0.4966,<= 0.50,0.0716,0.0794,0.0472
+age,Yaş (age),0.9951,0.4966,<= 54.50,0.05,0.0501,0.034
+chol,Serum Kolesterol (chol),0.9951,0.4966,<= 228.00,0.022,0.0235,0.0149
+restecg,İstirahat EKG (restecg),0.9951,0.4966,<= 1.50,0.0194,0.0195,0.0133
+trestbps,İstirahat KB (trestbps),0.9951,0.4966,<= 143.00,0.0173,0.0232,0.0119
+fbs,Açlık Kan Şekeri (fbs),0.9951,0.4966,<= 0.50,0.0015,0.0025,0.001

@@ -1,0 +1,6 @@
+﻿Değişken Kodu,Klinik Tanım,N (Geçerli),Eksik (n),Ortalama (Mean),Std. Sapma (SD),Medyan (Median),Çeyrekler Açıklığı (IQR),Min,Q1 (%25),Q3 (%75),Max,Çarpıklık (Skewness),Basıklık (Kurtosis),Sağlıklı (0) Ort±SS,Hasta (1) Ort±SS
+age,Yaş (Yıl),303,0,54.44,9.04,56.0,13.0,29.0,48.0,61.0,77.0,-0.21,-0.52,52.59 ± 9.51,56.63 ± 7.94
+trestbps,İstirahat Kan Basıncı (mm Hg),303,0,131.69,17.6,130.0,20.0,94.0,120.0,140.0,200.0,0.71,0.88,129.25 ± 16.20,134.57 ± 18.77
+chol,Serum Kolesterol (mg/dL),303,0,246.69,51.78,241.0,64.0,126.0,211.0,275.0,564.0,1.14,4.49,242.64 ± 53.46,251.47 ± 49.49
+thalach,Maksimum Kalp Hızı (bpm),303,0,149.61,22.88,153.0,32.5,71.0,133.5,166.0,202.0,-0.54,-0.05,158.38 ± 19.20,139.26 ± 22.59
+oldpeak,ST Depresyonu (oldpeak),303,0,1.04,1.16,0.8,1.6,0.0,0.0,1.6,6.2,1.27,1.58,0.59 ± 0.78,1.57 ± 1.30
